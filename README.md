@@ -8,7 +8,7 @@
 
 ![Chalkolate screenshot](public/chalkolate-screenshot.jpg)
 
-Catches math, physics, spelling, and other mistakes during lectures in real time by watching boards, screens, and videos. 🏆 Winner of the "Undo Button" theme at McGill CodeJam 16. Watch the [demo video](https://www.youtube.com/watch?v=5CWQiQBad44) or view the [Devpost submission](https://devpost.com/software/chalkolate).
+Catches math, physics, spelling, and other mistakes during lectures in real time by watching boards, screens, and videos. Winner of the Undo Button theme at McGill CodeJam 16. Watch the [demo video](https://www.youtube.com/watch?v=5CWQiQBad44) or view the [Devpost submission](https://devpost.com/software/chalkolate).
 
 ## Problem
 
